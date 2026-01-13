@@ -556,6 +556,6 @@ public class AtoZ {
                     System.out.println("please Enter valid Letter :");
                     System.exit(0);
             }
-        }while(true);//rohit just learningbdfhdufi
+        }while(true);//rohit just learning
     }
 }
